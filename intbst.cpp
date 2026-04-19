@@ -80,7 +80,6 @@ printPreOrder(n->right);
 // print tree data in-order, with helper
 void IntBST::printInOrder() const {
       printInOrder(root);
-    cout<< endl;
 }
 void IntBST::printInOrder(Node *n) const {
   if(n == nullptr){
@@ -94,7 +93,6 @@ printInOrder(n->right);
 // prints tree data post-order, with helper
 void IntBST::printPostOrder() const {
     printPostOrder(root);
-    cout<< endl;
 }
 
 void IntBST::printPostOrder(Node *n) const {
